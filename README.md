@@ -13,3 +13,11 @@ The bundled dataset is synthetic. The quality score is 100 × (1 − fraction of
 
 ## Deploy
 Upload the files to a public GitHub repository. On Streamlit Community Cloud, choose the repository, main branch and `app.py` as entry point.
+
+## Live Application
+
+Try MedData IQ directly in your browser:
+
+[Launch MedData IQ](https://meddata-iq.streamlit.app)
+
+Select **Synthetic demo** in the sidebar to explore the application without uploading a dataset. No installation is required.
